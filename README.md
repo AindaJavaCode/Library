@@ -7,7 +7,6 @@ This project was created with security and secure-coding in mind using prepared 
 | Threat | Mitigation |
 |---|---|
 | SQL injection | Prepared statements for every query |
-| Argon2id hashing with a per-user salt, plus a pepper kept outside the database |
-|Loaded from an environment variable, never committed |
-| Strict password requirements enforcing (length, caps, special character etc.) | 
+| Dictionary and brute force attacks | Argon2id hashing with a per-user salt, plus a pepper kept outside the database. Loaded from an environment variable, never committed |
+| Dictionary and brute force attacks/ Database breach | Strict password requirements enforcing (length, caps, special character etc.) | 
 
