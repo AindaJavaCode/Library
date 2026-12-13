@@ -1,4 +1,4 @@
-# Drumcondra Library
+# Library
 
 A command-line library system built with Java, JDBC and PostgreSQL. Customers can create an account, search the catalogue, borrow and return books, and see what is currently on loan to them.
 
