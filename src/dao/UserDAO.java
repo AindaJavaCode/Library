@@ -13,7 +13,7 @@ public class UserDAO {
 
 
     public Set<Integer> searchBooks(String searchTerm){
-        String sql = "SELECT * FROM books WHERE book_name LIKE ? OR book_author LIKE ?";
+        String sql = "SELECT * FROM books WHERE book_name LIKE ? OR book_author ILIKE ?";
         Set<Integer> displayedBookIDs = new HashSet<>();
 
         try(Connection conn = DBConnection.getConnection();

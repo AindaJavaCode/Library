@@ -80,7 +80,7 @@ public class AuthService {
 
         return password.length() >= PASSWORD_MIN_LENGTH && password.length() <=PASSWORD_MAX_LENGTH && password.matches(geOneNumberRegex)
                 && password.matches(geOneSpecialCharacterRegex) && password.matches(geTwoLetterRegex)
-                && password.matches(geOneUpperOneLowerLetter);
+                && password.matches(geOneUpperOneLowerLetter) && password.equals(password.trim());
     }
 
     public boolean validUsername(String username){

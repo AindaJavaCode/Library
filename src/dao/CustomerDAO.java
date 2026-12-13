@@ -17,7 +17,7 @@ public class CustomerDAO {
 
     private static final String SEARCH_BOOKS_BY_ID = "SELECT * FROM books WHERE book_ID = ?";
 
-    private static final String UPDATE_BORROW_BOOK = "UPDATE books SET isborrowed_by_customer_id = ?, is_borrowed = ? WHERE book_id = ?";
+    private static final String UPDATE_BORROW_BOOK = "UPDATE books SET isborrowed_by_customer_id = ?, is_borrowed = ? WHERE book_id = AND is_borrowed = false";
 
     private static final String DISPLAY_BOOKS = "SELECT book_id, book_name, book_author FROM books WHERE isborrowed_by_customer_id = ?";
 

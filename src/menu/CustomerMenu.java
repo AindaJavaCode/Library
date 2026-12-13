@@ -3,7 +3,7 @@ package menu;
 import dao.CustomerDAO;
 import model.Customer;
 import dao.UserDAO;
-
+import static util.InputUtils.readIntOnly;
 import java.util.Scanner;
 import java.util.Set;
 
@@ -129,28 +129,8 @@ public class CustomerMenu {
 
         }
 
-
-
-
-
     }
 
-    private int readIntOnly(Scanner scanner) {
-        while (true) {
-            String input = scanner.nextLine().trim();
 
-            // Check if input contains ONLY digits
-            if (!input.matches("\\d+")) {
-                System.out.println("Invalid input. Numbers only. Try again");
-                continue;
-            }
-            try{
-                return Integer.parseInt(input);
-            } catch (NumberFormatException e) {
-                System.out.println("Number too large. Please enter a smaller number");
-            }
-
-        }
-    }
 
 }

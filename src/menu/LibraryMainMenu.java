@@ -1,12 +1,11 @@
 package menu;
 
-import com.password4j.Password;
 import model.Customer;
 import service.AuthService;
 import java.util.Scanner;
-
 import static service.AuthService.PASSWORD_MAX_LENGTH;
 import static service.AuthService.PASSWORD_MIN_LENGTH;
+import static util.InputUtils.readIntOnly;
 
 public class LibraryMainMenu {
 
@@ -25,8 +24,7 @@ public class LibraryMainMenu {
         System.out.println("2. Create a customer account");
         System.out.println("3. Login as Admin");
 
-    int choice = scanner.nextInt();
-        scanner.nextLine();
+    int choice = readIntOnly(scanner);
 
         switch (choice){
          case 1 -> loginCustomer();
@@ -86,6 +84,7 @@ private void loginCustomer(){
         System.out.printf("**Password must contain a mix of capital and lowercase letters,\na number, and a special character\n" +
                 "It must also have a minimum of %d characters and a maximum of %d characters**\n", PASSWORD_MIN_LENGTH, PASSWORD_MAX_LENGTH);
         System.out.print("Choose a password : ");
+        //String password = System.console().readPassword("Choose a password");
         String password = scanner.nextLine();
         System.out.print("Email : ");
         String email = scanner.nextLine();
