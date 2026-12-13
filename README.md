@@ -107,13 +107,3 @@ javac -d out -cp "lib/*:postgresql-42.7.13.jar" $(find src -name "*.java")
 cp src/psw4j.properties out/
 java -cp "out:lib/*:postgresql-42.7.13.jar" main.Main
 ```
-
-## Planned improvements
-
-- Move database credentials into environment variables
-- Make borrowing a single atomic update, so simultaneous requests cannot both succeed
-- Add database constraints for unique usernames and emails
-- Hide passwords as they are typed
-- Update the password policy to favour length over character rules
-- Adopt Maven for dependency management and add unit tests
-- Build the administrator features
